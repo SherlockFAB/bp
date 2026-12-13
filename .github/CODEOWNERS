@@ -1,0 +1,11 @@
+# Require security-focused review for critical CI/CD and security files.
+
+# Global default owners
+* @fermin
+
+# Workflow and security policy files
+.github/workflows/* @fermin
+.github/CODEOWNERS @fermin
+pom.xml @fermin
+owasp-suppressions.xml @fermin
+k6/*.js @fermin

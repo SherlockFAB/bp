@@ -4,6 +4,9 @@ on:
   push:
   pull_request:
 
+permissions:
+  contents: read
+
 jobs:
   build_package:
     name: Build package
@@ -93,6 +96,9 @@ jobs:
     needs: [acceptance_tests, dependency_check]
     if: github.ref == 'refs/heads/master' && github.event_name == 'push'
     runs-on: ubuntu-latest
+    environment:
+      name: staging
+      url: https://bpcafermin-staging-awffb2ayhka8f9a9.denmarkeast-01.azurewebsites.net
 
     steps:
       - name: Download Maven package
