@@ -57,6 +57,8 @@ class BloodPressureControllerTest {
                 .andExpect(content().string(org.hamcrest.Matchers.containsString("Y-axis — Systolic")))
                 .andExpect(content().string(org.hamcrest.Matchers.containsString("X-axis — Diastolic")))
                 .andExpect(content().string(org.hamcrest.Matchers.containsString("Submit")))
+                .andExpect(content().string(org.hamcrest.Matchers.containsString("Save reading")))
+                .andExpect(content().string(org.hamcrest.Matchers.containsString("Saved readings")))
                 .andExpect(content().string(org.hamcrest.Matchers.containsString("highest-severity level")))
                 .andExpect(header().string("X-Frame-Options", "DENY"))
                 .andExpect(header().string("X-Content-Type-Options", "nosniff"));
