@@ -13,6 +13,39 @@ The project uses Spring Boot 3.5, Java 21, Thymeleaf, Bean Validation, and JUnit
 - Displays the calculated category in the browser
 - Includes JUnit tests for category calculation
 
+## Feature PRs
+
+- User save history feature (Save reading button + saved history list + tests): https://github.com/SherlockFAB/bp/pull/1
+
+Feature proof screenshot:
+
+![User save history feature screenshot](docs/screenshots/user-history-save-feature.png)
+
+## GitHub Token Setup (Tools/Integrations)
+
+To connect external tools or scripts to this repository, add a personal access token as a repository secret.
+
+1. Open your repository on GitHub.
+2. Go to **Settings -> Secrets and variables -> Actions**.
+3. Click **New repository secret**.
+4. Use name `GH_TOKEN` (or the exact name your tool expects).
+5. Paste your token value and click **Add secret**.
+
+Recommended scopes for classic PAT:
+
+- `repo` (private/public repo access as needed)
+- `workflow` (only if the tool updates workflow files)
+
+Security notes:
+
+- Never commit tokens into code or `.env` files tracked by git.
+- Rotate tokens if shared accidentally.
+- Prefer fine-grained PATs with minimum required permissions.
+
+Repository secrets proof screenshot:
+
+![GitHub repository secrets proof](docs/screenshots/github-secrets-proof.png)
+
 ## Classification Rules
 
 - **Low:** systolic below 90 and diastolic below 60
