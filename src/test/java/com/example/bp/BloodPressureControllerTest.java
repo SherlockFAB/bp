@@ -71,7 +71,7 @@ class BloodPressureControllerTest {
                 .andExpect(status().isOk())
                 .andExpect(view().name("index"))
                 .andExpect(content().string(org.hamcrest.Matchers.containsString("High Blood Pressure")))
-                .andExpect(content().string(org.hamcrest.Matchers.containsString("Highest blood-pressure level:")));
+                .andExpect(content().string(org.hamcrest.Matchers.containsString("Result:")));
     }
 
     @Test
